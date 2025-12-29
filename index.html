@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Арабский язык для русскоязычных</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Arial, sans-serif;
+      background: #ffffff;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+
+    header {
+      border-bottom: 1px solid #e5e7eb;
+      background: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 18px 20px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    nav .menu a {
+      margin-left: 16px;
+      font-size: 15px;
+      text-decoration: none;
+      color: #0f172a;
+    }
+
+    .btn {
+      background: #14b68a;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 10px;
+      display: inline-block;
+      transition: .15s;
+    }
+
+    .btn:hover { opacity: .9; }
+
+    .section { padding: 55px 0; }
+
+    .section h2 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: #0d6b4f;
+      font-size: 22px;
+    }
+
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 14px 16px;
+      background: #ffffff;
+    }
+
+    .grid { display: grid; gap: 14px; }
+    @media (min-width: 900px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .arabic {
+      direction: rtl;
+      text-align: right;
+      color: #0d6b4f;
+      font-size: 19px;
+      margin-bottom: 4px;
+    }
+
+    .price { color: #0d6b4f; font-weight: 600; }
+
+    footer {
+      border-top: 1px solid #e5e7eb;
+      background: #fafafa;
+      padding: 35px 0;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      background: #14b68a;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 40px;
+      font-weight: 600;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div><strong>Арабский язык</strong></div>
+
+      <div class="menu">
+        <a href="#about">О курсе</a>
+        <a href="#requirements">Как поступить</a>
+        <a href="#levels">Уровни</a>
+        <a href="#pricing">Цены</a>
+        <a href="#phrases">Фразы</a>
+        <a href="#contact">Контакты</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h1 style="margin:0 0 10px;color:#0d6b4f;font-size:30px;">
+      Арабский язык — понятно, спокойно, с практикой
+    </h1>
+
+    <p>
+      Мы идём шаг за шагом, без перегруза — чтобы арабский язык стал понятным
+      и удобным для изучения.
+    </p>
+
+    <a class="btn" href="https://wa.me/79993998089" target="_blank" rel="noopener">
+      Написать в WhatsApp
+    </a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>О курсе</h2>
+
+    <div class="card">
+      Мы изучаем арабский язык, правильно произносим фразы,
+      много тренируемся на практике. Есть аудирование, чтобы
+      не было скучно и однообразно.  
+      <br><br>
+      Уже после подготовительного этапа и первого уровня
+      уроки проводятся на 60–70% на арабском языке —
+      постепенно студенты начинают понимать и говорить.
+    </div>
+  </div>
+</section>
+
+<section id="requirements" class="section">
+  <div class="container">
+    <h2>Что нужно, чтобы поступить</h2>
+
+    <div class="card">
+      Чтобы начать обучение, нужно хотя бы:
+      <ul style="margin-top:6px;">
+        <li>уметь читать на арабском языке;</li>
+        <li>пройти вводное правило и базовые объяснения;</li>
+        <li>быть готовым заниматься регулярно.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="levels" class="section">
+  <div class="container">
+    <h2>Уровни обучения</h2>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <strong>Подготовительный уровень</strong><br>
+        Длительность: 2–3 месяца.  
+        Алфавит, чтение, основы произношения.
+      </div>
+
+      <div class="card">
+        <strong>Первый уровень</strong><br>
+        Это уже основной курс.  
+        Длительность: до 6 месяцев в среднем.
+      </div>
+
+      <div class="card">
+        <strong>Второй уровень — средний</strong><br>
+        Больше грамматики и практики.  
+        Длительность: до 8 месяцев в среднем.
+      </div>
+
+      <div class="card">
+        <strong>Продвинутый уровень</strong><br>
+        Углублённая работа с речью и текстами.  
+        Длительность: 4–6 месяцев.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="section">
+  <div class="container">
+    <h2>Цены</h2>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h3 style="margin:0 0 6px;">Групповые занятия</h3>
+        <div class="price">3 500 ₽</div>
+        3 раза в неделю · 1 час
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 6px;">Индивидуальные занятия</h3>
+        <div class="price">8 000 ₽</div>
+        Персонально (для мужчин)
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="phrases" class="section">
+  <div class="container">
+    <h2>Полезные фразы</h2>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="arabic">اَلسَّلَامُ عَلَيْكُمْ</div>
+        — Мир вам / Здравствуйте
+      </div>
+
+      <div class="card">
+        <div class="arabic">كَيْفَ حَالُكَ؟</div>
+        — Как дела?
+      </div>
+
+      <div class="card">
+        <div class="arabic">شُكْرًا</div>
+        — Спасибо
+      </div>
+
+      <div class="card">
+        <div class="arabic">مَرْحَبًا</div>
+        — Привет
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Контакты</h2>
+
+    <p>Пишите — отвечу на вопросы и помогу выбрать уровень обучения.</p>
+
+    <a class="btn" href="https://wa.me/79993998089" target="_blank" rel="noopener">
+      Написать в WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © Арабский язык — обучение для русскоязычных
+  </div>
+</footer>
+
+<a class="floating-whatsapp" href="https://wa.me/79993998089" target="_blank" rel="noopener">
+  WhatsApp
+</a>
+
+</body>
+</html>
